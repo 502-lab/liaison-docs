@@ -22,7 +22,7 @@ Liaison의 **공통 문서 저장소**입니다. `liaison-app`, `liaison-back`, 
 
 ## 각 저장소에서 처음 받을 때
 ```bash
-git clone --recursive https://github.com/502-lab/liaison-back.git
+git clone --recursive https://github.com/liaison-team/liaison-back.git
 # 이미 받았다면
 git submodule update --init
 ```
