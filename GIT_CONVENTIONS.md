@@ -85,7 +85,7 @@ git switch -c feat/login-screen
   - 고치는 PR에도 공격 방법을 자세히 적지 않습니다.
 - **WBS ID:** 관련 WBS 항목이 있으면 이슈의 WBS ID 칸에 적습니다(예: `1.0.5`).
 - **PR 연결:** PR 본문의 '관련 이슈'에 `Closes #번호`를 적으면 병합할 때 이슈가 닫힙니다.
-  - 다른 저장소 이슈는 `Closes 502-lab/liaison-web#번호`처럼 적습니다.
+  - 다른 저장소 이슈는 `Closes liaison-team/liaison-app#번호`처럼 적습니다.
   - 닫지 않고 연결만 할 때는 `#번호`만 적습니다.
 - **라벨:** 템플릿이 붙이는 라벨을 그대로 씁니다. 문서만 바꾸는 일이면 `documentation`을 더합니다.
 - **닫을 때:** 이유를 한 줄 남깁니다. 고친 PR 번호를 적거나, 중복이면 `duplicate`, 하지 않기로 했으면 `wontfix`를 붙입니다.
