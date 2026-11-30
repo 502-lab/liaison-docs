@@ -4,7 +4,7 @@
 - **기준**: 노션 「기획서 v2」(2026-11-03 개정), 2026-10-31 결정사항, 법무 문서(`법무/`), 개발 검증 문서(`개발/`)
 - **마지막 갱신**: 2026-11-30. 고친 내역은 이 저장소의 커밋 기록에 있습니다
 - **용도**: 기획·디자인·개발·법무가 같은 개념을 같은 말로 부르기 위한 기준입니다. 화면 문구, 문서, 코드 이름을 정할 때 이 문서를 따릅니다.
-- **위치**: 공통 문서 저장소 `502-lab/liaison-docs`의 `GLOSSARY.md`가 유일한 원본입니다. 각 저장소는 `docs/common/`(git submodule)으로 이 문서를 봅니다.
+- **위치**: 공통 문서 저장소 `liaison-team/liaison-docs`의 `GLOSSARY.md`가 유일한 원본입니다. 각 저장소는 `docs/common/`(git submodule)으로 이 문서를 봅니다.
 - **갱신**: 담당은 기획 세션입니다. 고칠 때는 `liaison-docs`에 PR을 올립니다. 각 저장소에는 Dependabot이 문서 버전 갱신 PR을 자동으로 만듭니다.
 
 ## 읽는 법
@@ -218,7 +218,7 @@
 | 가명 통계 | — | 개인을 알아볼 수 있는 정보를 지우고 여러 학원 데이터를 합친 통계. 가명 처리한 정보(가명정보)도 개인정보로 봅니다 | **현재는 하지 않습니다.** 나중에 하려면 위탁 문서를 먼저 고치고 학원 동의(필요하면 정보주체 동의)를 받아야 하며, 동의하지 않은 학원 데이터는 쓰지 않습니다. 후보 3가지: 주의 기준값 다듬기, 영업용 집계(운영자 목적이라 검토가 더 필요), 교재별 진도 추천 |
 | 개인정보 처리 위탁 문서 (위탁 문서) | — | 학원(처리자)과 운영자(수탁자)가 맺는 문서. 맡기는 업무 범위와 하지 않는 일을 정합니다 | 원장 웹에서 동의해야 학원이 활성화됩니다(v1.3). 파일럿 학원과 웹 동의 기능이 준비되기 전에 가입하는 학원은 원장이 종이·PDF로 직접 서명하고(팀원 대리 서명 금지) 운영자가 서면 동의 기록으로 넣습니다 |
 | 재수탁자 | — | 운영자가 다시 맡기는 업체(서버·저장소 업체, FCM·APNs, 브라우저 푸시 서비스 등) | 학원은 위탁 문서 서명 때 허용 범위에 미리 동의합니다. 범위 안 교체는 적용 45일 전에 알립니다(원장 웹 통지와 원장 운영 알림, v1.3, 45일은 통지일부터 셈). 거부는 학원 해지 요청으로 하고(위약금 없음), 해지 요청이 접수될 때 거부로 기록합니다. 해지를 요청하지 않으면 답이 없는 것과 같이 적용일에 적용되고, 해지를 철회하면 거부도 철회되어 적용됩니다. 해지를 요청한 학원의 데이터는 새 업체로 옮기지 않습니다. 범위 밖 변경(예: 해외 서버, 맡기는 항목·목적이 늘어남)은 통지 화면을 쓰지 않고, 바뀐 위탁 문서에 원장 서명을 받습니다(운영 절차). 동의를 받기 전까지 그 학원에는 적용하지 않고, 모든 학원이 함께 쓰는 서버 등이면 적용일을 미룹니다 |
-| 처리 현황 확인서 | — | 운영자가 학원에 보내는, 그 학원 데이터를 어떻게 처리했는지(접근 기록 점검, 삭제 실행 내역) 정리한 문서 | 연 1회와 파일럿 종료 때 |
+| 처리 현황 확인서 | — (발급 기록은 `processing_status_reports`, 가칭) | 운영자가 학원에 보내는, 그 학원 데이터를 어떻게 처리했는지(접근 기록 점검, 삭제 실행 내역) 정리한 문서 | 연 1회와 파일럿 종료 때. 원장은 원장 웹의 위탁 문서·처리 현황 확인서 서랍에서 PDF로 내려받고, 내려받기는 접근 기록에 남깁니다(v1.3). 보관은 보관표를 봅니다 |
 | 사고 대응 | — | 개인정보 사고 때 운영자가 하는 일: 세션 끊기, 점검 모드, 운영자 안내 발송(대상은 운영자가 고른 학원·역할·사람으로, 범위(전체·학원·사람)와 받는 역할을 따로 고름, 고정 문구 푸시 + 알림함 본문, 22:00~07:00에는 무음이고 알림함에는 바로 넣음, 푸시에 '사고' 같은 말을 쓰지 않음, 수신자별 발송·읽음 기록), 사고 안내 페이지(서비스와 분리된 정적 페이지) | WBS 1.0.31·1.0.32 |
 | 학원 데이터로 하지 않는 일 | — | 위탁 문서에 적은 금지 목록: 광고, 여러 학원 통합 통계, AI 학습·판정 기준 조정, 판매, 다른 학원 노출 | 원장·선생님 화면에 그 학생이 다니는 다른 학원의 이름·숙제·합계를 보여주지 않습니다(학생 본인 화면은 괜찮음). AI 판독(선택 동의한 학생의 사진을 이미 만들어진 모델에 보내 결과만 받는 것)은 'AI 학습'에 해당하지 않습니다 |
 | 개인정보 영향 검토 (PIA) | — | 실제 학생 데이터 처리에 대해 작성한 자율 검토. 법률상 "개인정보 영향평가"(제33조, 공공기관 의무 평가)가 아닙니다 | AI 판독은 이 검토 범위 밖이고 따로 검토합니다(WBS 3.0.6) |
@@ -251,6 +251,7 @@
 | 개인정보 요청 기록 | 처리한 날부터 3년(ID만, 소속이 지워지거나 학원이 해지돼도 남김). 원장 계정 삭제 요청도 같습니다. 정정할 항목은 고른 항목 코드만 남기고 자유 입력이나 고치기 전·후 값은 남기지 않음. 거절은 사유 코드만 남김 |
 | 학원 해지 기록(`organization_terminations`, 가칭) | 요청 시각부터 3년. 학원 파기 대상에서 뺌 |
 | 위탁 문서 동의 기록(`organization_agreements`, 가칭, 서명자 이름 포함)과 서명본 | 학원 데이터 파기일(해지 요청일 + 30일)부터 5년 뒤 삭제(개인정보 보호법 제26조 제1항 근거, 12/2 법무 묶음에서 다시 확인). 개인 과외 가입을 30일 안에 마치지 못해 지울 때는 함께 바로 지움(11/30 법무) |
+| 처리 현황 확인서 PDF(`processing_status_reports`, 가칭) | 발급일부터 3년(다음 발급 때 지우지 않음). 학원 해지 때는 학원 데이터 파기와 함께 삭제. 발급 행은 파일 키를 비우고 학원 파기일부터 5년(보낸 근거) |
 | 삭제 작업 실행 기록(`deletion_runs`, 가칭) | 실행일부터 3년 |
 | 지운 데이터 ID 목록(`deletion_tombstones`, 가칭) | 지운 날부터 8일. ID만, 백업 복원 뒤 다시 지우는 데만 씀 |
 | 운영자 안내와 받는 사람·받는 역할 기록(`operator_announcements`·`operator_announcement_recipients`·`operator_announcement_audience_roles`, 가칭) | 보낸 날부터 3년. 받는 사람 칸은 계정 FK 없이 ID 값만 두고, 본문에 특정인 이름을 쓰지 않음 |
@@ -339,6 +340,7 @@
 | `subprocessor_change_responses` | 재수탁자 변경에 대한 학원별 응답 | v1.3 | 가칭. 코드 이름 확정은 해당 WBS 설계 때. 칸 값(가칭): `response`(응답): CONFIRMED / REJECTED. 미응답은 행 없음 |
 | `subprocessor_change_reminders` | 범위 밖 변경의 재안내 기록(운영자 입력) | v1.3 | 가칭. 코드 이름 확정은 해당 WBS 설계 때. 칸 값(가칭): `channel`(수단): EMAIL / PHONE |
 | `organization_terminations` | 학원 해지 요청(학원 파기 뒤에도 남는 기록) | v1.0 | 가칭. 코드 이름 확정은 해당 WBS 설계 때. 종료 처리는 v1.0부터 관리 스크립트로 하고, 원장 웹 요청만 v1.3입니다. 칸 값(가칭): `reason`(해지 사유): DIRECTOR_REQUEST / LOCK_EXPIRED(잠긴 지 90일) / PILOT_NOT_CONTINUED / OPERATOR (가칭) |
+| `processing_status_reports` | 처리 현황 확인서 발급 기록과 PDF 파일(학원 단위) | v1.3 | 가칭. 코드 이름 확정은 해당 WBS 설계 때. 칸(가칭): 학원 ID(값만)·대상 기간·발급일·원장이 처음 내려받은 시각·파일 키(PDF를 지우면 비움)·행 삭제 시각. 사람 이름은 두지 않음. PDF에도 원장·학원 담당자 이름을 넣지 않음(별지 2의 '확인' 칸은 비움). 원장은 원장 웹의 위탁 문서·처리 현황 확인서 서랍에서 PDF를 내려받고, 내려받기는 접근 기록에 남김. 보관은 보관표 '처리 현황 확인서 PDF' |
 | `system_setting_changes` | 기능 스위치·켠 버전 목록 변경 기록 | v1.0 | 가칭. 코드 이름 확정은 해당 WBS 설계 때 |
 | `privacy_requests` | 열람·정정·삭제 요청 기록(원장 계정 삭제 요청 포함, 11/21 개발 확정) | v1.0 | 가칭. 코드 이름 확정은 해당 WBS 설계 때. 칸 값(가칭): `request_type`(요청 종류): ACCESS / CORRECTION / DELETION / PROCESSING_STOP(처리정지, 11/27) / ACCOUNT_DELETION (가칭); `reject_reason_code`(거절 사유): NULL 허용, 거절일 때만 채움. LEGAL_RESTRICTION / THIRD_PARTY_RIGHTS / NO_DATA / NO_ERROR / SERVICE_REQUIRED (가칭). 종류별로 받는 코드: ACCESS는 LEGAL_RESTRICTION·THIRD_PARTY_RIGHTS·NO_DATA, CORRECTION은 NO_DATA·NO_ERROR, DELETION은 LEGAL_RESTRICTION·NO_DATA, PROCESSING_STOP은 LEGAL_RESTRICTION·NO_DATA·SERVICE_REQUIRED, ACCOUNT_DELETION은 거절 없음. 서버는 종류에 맞지 않는 코드를 거절함. 처리 메모 칸은 두지 않음(11/27 법무); `correction_item`(정정할 항목): v1.1 · NULL 허용. NAME / GRADE / BIRTH_DATE / SCHOOL_NAME / HOMEWORK / PERFORMANCE_RECORD / OTHER / RELATION(v1.3, 보호자의 학생과의 관계) (가칭). 보호자가 고를 수 있는 항목은 NAME·RELATION. 자유 입력 없음; `status`(처리 상태): PENDING / COMPLETED / REJECTED / CANCELED (가칭). ACCOUNT_DELETION에는 REJECTED가 없습니다(원장 계정 삭제 요청 행) |
 | `deletion_runs` | 자동 삭제 작업 실행 기록 | v1.0 | 가칭. 코드 이름 확정은 해당 WBS 설계 때. 칸 값(가칭): `job_type`(작업 종류): MEMBERSHIP_DATA / SUBMISSION_PHOTOS / WORKSHEET_FILES / INVITATIONS / UNAPPROVED_SIGNUPS / ORPHAN_ACCOUNTS / ORGANIZATION_PURGE / LOG_EXPIRY(기록·위탁 동의 등 보관 기간 만료) / NOTIFICATIONS(90일) / ACCOUNT_DELETION(계정 삭제 뒤 학원을 가로지르는 정리, 예: reported_user_id 비우기) / GUARDIAN_LINKS(v1.3) / SCHEDULES(v2.3) / MESSAGES(v3.2) / TUTOR_SIGNUPS(v3.3) / TEXTBOOK_FEEDBACK_TEXTS(v1.3, 교재 수정 이유·신고 설명 30일 삭제) (가칭). ACCOUNT_DELETION 작업은 바꾼 행 수를 남김; `result`(결과): SUCCEEDED / FAILED |
