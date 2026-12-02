@@ -74,7 +74,7 @@
 | 저장소 | 파트 문서 | 담는 것(예) |
 |---|---|---|
 | liaison-back | `docs/BACKEND.md` | Java 이름, 패키지 구조, 오류 응답 구현, 학원 격리, Flyway, 보안 핵심 경로, 출시 버전 게이트, 테스트(JUnit·Testcontainers), 실행 방법 |
-| liaison-web | `docs/WEB.md` | App Router 구조, 데이터 불러오기·캐시, 세션, 화면 기준, PWA·웹 푸시, 테스트, 실행 방법 |
+| liaison-web | `docs/WEB.md` | 라우팅 구조, 데이터 불러오기·캐시, 세션, 화면 기준, PWA·웹 푸시, 테스트, 실행 방법 |
 | liaison-app | `docs/ARCHITECTURE.md` | 계층·Riverpod, flavor, API 클라이언트, 토큰 저장, 알림 채널, 촬영·EXIF, 빌드 플래그, 테스트, 실행 방법 |
 
 - 파트 문서는 공통 문서를 따릅니다. 서로 다르면 공통 문서가 우선이고, 공통 규칙을 바꿀 일이면 이 저장소에 PR을 올립니다.
